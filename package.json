@@ -1,0 +1,13 @@
+{
+  "name": "rosso-vulnerable-app-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small local HTTP fixture application for rosso-security feasibility testing.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
