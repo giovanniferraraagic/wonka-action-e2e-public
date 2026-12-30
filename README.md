@@ -8,3 +8,5 @@ Endpoints:
 - `GET /files?name=<name>`
 
 Run locally: `node server.js` (listens on `127.0.0.1`, configurable via `PORT`).
+
+This repository is an intentionally vulnerable test fixture for rosso-security Action runs.
